@@ -79,7 +79,7 @@
     "uploadthing": "^7.7.4",
     "util-utils": "^1.0.3",
     "valtio": "^2.3.2",
-    "ws": "^8.20.0",
+    "ws": "^8.23.0",
     "zod": "^4.4.2"
   },
   "devDependencies": {

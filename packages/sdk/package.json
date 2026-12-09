@@ -30,7 +30,7 @@
   "author": "Izan Gil <npm@srizan.dev>",
   "license": "MIT",
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^25.1.0",
