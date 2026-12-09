@@ -28,7 +28,7 @@
     "tsup": "^8.0.1"
   },
   "dependencies": {
-    "ws": "^8.17.0",
+    "ws": "^8.23.0",
     "@hctv/db": "workspace:*"
   },
   "peerDependencies": {
